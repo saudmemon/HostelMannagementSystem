@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Hostel Complaint System</string>
+    <string name="title_activity_main">Hostel Complaint System</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_register">Register</string>
+    <string name="title_activity_student_dashboard">Student Dashboard</string>
+    <string name="title_activity_admin_dashboard">Admin Dashboard</string>
+    <string name="title_activity_submit_complaint">Submit Complaint</string>
+    <string name="title_activity_complaint_detail">Complaint Detail</string>
+</resources>
