@@ -2,7 +2,7 @@
 
 A comprehensive Android application built with **Java** for managing hostel-related complaints efficiently. This project is designed for university students and administrators to streamline the process of reporting, tracking, and resolving hostel issues.
 
-## Key Features
+Key Features
 
 ### For Students
 *   **Easy Registration & Login**: Secure account creation with room and phone details.
@@ -38,7 +38,7 @@ A comprehensive Android application built with **Java** for managing hostel-rela
 4.  Wait for **Gradle Sync** to complete.
 5.  Run the app on an **Emulator** or a physical device.
 
-## Default Credentials
+Default Credentials
 
 For quick testing, you can use the following accounts:
 
