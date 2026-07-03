@@ -59,5 +59,5 @@ app/src/main/java/com/example/hostelmannagementsystem/
 └── AppController.java # Global initialization
 ```
 
-## License
+## License .
 This project is developed for academic purposes. Feel free to use and modify it for learning.
